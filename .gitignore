@@ -1,0 +1,13 @@
+# Raw uncompressed data (exceeds GitHub's 100 MB limit; use data/COVID_19.csv.gz)
+data/COVID_19.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
